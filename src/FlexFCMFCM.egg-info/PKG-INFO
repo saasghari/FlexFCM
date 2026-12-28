@@ -1,0 +1,34 @@
+Metadata-Version: 2.4
+Name: FlexFCMFCM
+Version: 0.0.1
+Summary: A configurable, object-oriented Python library for Fuzzy Cognitive Maps (FCMs), with or without learning.
+Author-email: saasghari <saasghari@gmail.com>
+License-Expression: MIT
+Project-URL: Homepage, https://github.com/saasghari
+Project-URL: Issues, https://github.com/saasghari/FlexFCM
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
+
+# FlexFCM
+
+FlexFCM is a Python library for Fuzzy Cognitive Maps (FCMs).
+
+A Fuzzy Cognitive Map is a weighted directed graph that models causal
+relationships between concepts. It can be used to study how a system
+evolves over time and to run what-if scenarios.
+
+## Goals
+
+- Support FCMs both with and without learning
+- Support crisp and fuzzy connection weights
+- Provide a selection of well-known inference rules, threshold functions
+  and learning algorithms
+
+## Project Status
+
+FlexFCM is under development. More details and usage examples will be
+added once the code is complete.

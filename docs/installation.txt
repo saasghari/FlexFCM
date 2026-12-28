@@ -1,0 +1,5 @@
+install FlexFCM package from local system:
+	>pip install F:\Projects\FCM\implement\FlexFCM\FlexFCM
+
+install FlexFCM package from GitHub:
+	>pip install git+https://github.com/saasghari/FlexFCM.git

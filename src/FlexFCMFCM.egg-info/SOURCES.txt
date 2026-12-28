@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+src/FlexFCM/Concept.py
+src/FlexFCM/FCM.py
+src/FlexFCM/FCM_AHL.py
+src/FlexFCM/FlexFCM.py
+src/FlexFCM/InferenceRules.py
+src/FlexFCM/Relation.py
+src/FlexFCM/ThresholdFunctions.py
+src/FlexFCMFCM.egg-info/PKG-INFO
+src/FlexFCMFCM.egg-info/SOURCES.txt
+src/FlexFCMFCM.egg-info/dependency_links.txt
+src/FlexFCMFCM.egg-info/top_level.txt
